@@ -7,53 +7,57 @@
 
 body { 
     min-height: 100vh;
+    min-height: 100svh;
     background-color: hotpink;
+    background-image:url('../img/latarweb.webp');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
-nav {
-    margin-top: 10%;
+.navbar {
+    display: flex;
+    justify-content: space-between; /* nama di kiri, menu di kanan */
+    align-items: center;
+    width: 80%;
+    margin: 2rem auto 0;
+    padding: 1rem 1.5rem;
+    position: sticky;
+    top: 2rem;
     background: rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(10px);
-    padding: 1rem;
-    position: sticky;
-    width: 80%;
-    left: 50%;
-    transform: translateX(-50%);
-    top: 2rem;
     border-radius: 30px;
     border: 1px solid rgba(255, 255, 255, 0.5);
     box-shadow: 0 6px 6px rgba(0, 0, 0, 0.5);
 }
 
-ul {
+nav ul {
     list-style: none;
     display: flex;
-    justify-content: center;
-    gap: 3rem;
+    align-items: center;
+    gap: 5rem;
+    margin: 0;
+    padding: 0;
 }
 
-a { 
+.logo a {
+    color: aquamarine;
+    font-weight: 700;
     text-decoration: none;
-    color: deeppink;
-    font-weight: 500;
-    position: relative;
-    padding: 5px 0;
-    transition: color 0.3s ease;
 }
 
-a::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 2px;
-    background: white;
-    bottom: 0;
-    left: 50%;
-    transition: all 0.3s ease;
+nav a { 
+    display: inline-block;
+  padding: .5rem 1.2rem;
+  border-radius: 999px;
+  color: deeppink;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color .3s ease, color .3s ease;
 }
 
-a::hover::after{
-    width: 100%;
-    left: 0;
-
+nav a:hover, nav a:focus-visible {
+    background-color: cadetblue;
+    color: aliceblue;
 }
+
