@@ -1,3 +1,6 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
 
 :root {
   --bg: #f6fbff;
@@ -10,13 +13,55 @@
   --ink: #1e2433;
 }
 
+html { 
+  scroll-behavior: smooth;
+}
+
+section[id] { 
+  scroll-margin-top: 90px;
+}
+
+.site-header {
+  position: sticky;
+  top: 12px;
+  z-index: 100;
+  /* kegunaannya sama kaya di canva bring to front/send to back */
+  padding: 0 20px;
+}
+
+.navbar {
+  position: relative;
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 4px 4px 0 var(--pink), 6px 6px 0 var(--ink);
+  backdrop-filter: blur(8px);
+}
+
+.nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--ink);
+  font-family: monospace;
+  font-weight: 800;
+  font-size: 14px;
+}
 
 body {
   margin: 0;
+  overflow: hidden;
   color: var(--ink);
   font-family: "Trebuchet MS", "Segoe UI", sans-serif;
   background-color: var(--bg);
-  /* Airbrush glow + kertas grid biru pastel */
   background-image:
     radial-gradient(circle at 15% 20%, rgba(255, 181, 216, 0.45), transparent 40%),
     radial-gradient(circle at 85% 80%, rgba(124, 200, 250, 0.45), transparent 45%),
@@ -30,6 +75,7 @@ body {
 }
 
 .hero-window {
+  width: 100%;
   max-width: 960px;
   margin: 0 auto;
   background: rgba(255, 255, 255, 0.92);
@@ -40,6 +86,7 @@ body {
 }
 
 .window-title {
+  flex-wrap: wrap;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -197,3 +244,53 @@ body {
 .yellow.tag { background: var(--yellow);}
 .mint.tag { background: #8BE3C8;}
 .chrome-silver.tag { background:#D5DCE6;}
+
+@media (max-width: 768px) {
+  /* 1. Ubah foto & teks jadi tumpuk atas-bawah (bukan ke samping) */
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 24px;
+    padding: 28px 18px;
+  }
+
+  .hero-text {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero-text h1 {
+    font-size: 1.75rem;
+  }
+
+  .hero-tags {
+    justify-content: center;
+  }
+
+  .frame-photo {
+    width: 190px;
+  }
+
+  /* 2. Rapikan header catur agar muat di lebar HP */
+  .window-title {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 8px 10px;
+  }
+
+  .dot-color {
+    gap: 4px;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+  }
+
+  .window-bar,
+  .status-bar {
+    font-size: 10px;
+    padding: 2px 8px;
+    white-space: nowrap;
+  }
+}

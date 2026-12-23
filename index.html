@@ -10,15 +10,27 @@
     
     <!-- HEADER -->
  
-     <header class="navbar">
-        <a href="#" class="logo">Syifa Khairunisa Pandaw</a>
-    <nav class="nav-links">
-      <ul>
+     <header class="site-header">
+  <nav class="navbar" aria-label="Navigasi utama">
+    <a href="#home" class="nav-brand">
+      <span class="brand-badge" aria-hidden="true">✦</span>
+      <span>syifa.dev</span>
+    </a>
+     <input type="checkbox" id="menu-toggle" class="nav-checkbox">
+
+    <!-- 3. Tombol Hamburger (terhubung ke checkbox lewat atribut for="") -->
+    <label for="menu-toggle" class="nav-toggle" aria-label="Buka atau tutup menu navigasi">
+      <span class="bar" aria-hidden="true"></span>
+      <span class="bar" aria-hidden="true"></span>
+      <span class="bar" aria-hidden="true"></span>
+    </label>
+
+      <ul class="nav-links">
         <li><a href="home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
       </ul>
     </nav>
   </header>
