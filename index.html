@@ -10,29 +10,71 @@
     
     <!-- HEADER -->
  
-     <header>
-      <div class="navbar">
-        <div class="logo"><a href="#">Syifa Khairunnisa Pandaw</a></div>
-    <nav>
+     <header class="navbar">
+        <a href="#" class="logo">Syifa Khairunisa Pandaw</a>
+    <nav class="nav-links">
       <ul>
-        <li><a href="#About">About</a></li>
-        <li><a href="#Skills">Skills</a></li>
-        <li><a href="#Projects">Projects</a></li>
-        <li><a href="#Contact">Contact</a></li>
+        <li><a href="home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    </div>
   </header>
 
   <!-- KONTEN -->
    <main>
-    <section id="About">
-        <h1>Desainer yang juga menulis kode.</h1>
-        <p>Mahasiswa Informatika yang tertarik mengeksplorasi dunia teknologi. Saya gemar menuangkan ide visual melalui Canva, mengolah video sederhana dengan CapCut, dan mulai mempraktikkan pengodean tampilan antarmuka web. Meskipun masih di tahap pemula, saya selalu antusias untuk belajar dan mengembangkan keterampilan di bidang ini.</p>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-window">
+        <div class="window-bar"aria-hidden="true">
+          <div class="dot-color"></div>
+          <span class="dot pink"></span>
+          <span class="dot lime"></span>
+          <span class="dot yellow"></span>
+        </div>
+        <span class="window-bar">✦ portfolio.exe</span>
+        <span class="status-bar">Loading... 99%</span>
+      </div>
     </section>
     
 
-   </main>
+    <!-- HERO CONTENT -->
+     <div class="hero-content">
+      <div class="wrap-photo">
+        <span class="tag-sticker" aria-hidden="true"></span>
+
+        <figure class="frame-photo">
+          <img src="img/profile_syifa.webp" alt="foro profil syifa Khairunnisa" class="profile-photo">
+          <figcaption class="caption-photo">
+            <span>♡ Syifa Khairunisa Pandaw</span>
+          </figcaption>
+        </figure>
+
+        <!-- Sticker dekorasi -->
+        <img src="img/clover.png" alt="" class="sticker-clover" aria-hidden="true">
+      </div>
+
+     <div class="hero-text"> 
+      <h1 id="hero-heading">Desainer yang juga menulis kode</h1>
+      <p> Mahasiswa Informatika yang tertarik mengeksplorasi dunia teknologi. Saya gemar menuangkan ide visual melalui Canva, mengolah video sederhana dengan CapCut, dan mulai mempraktikkan pengodean tampilan antarmuka web. Tertarik untuk mempelajari Internet Of Things, selalu antusias untuk belajar dan mengembangkan keterampilan di bidang ini.</p>
+
+      <ul class="hero-tags" aria-label="keahlian">
+    <li class="lime tag">♪ CapCut</li>
+    <li class="blue tag">✦ Canva</li>
+    <li class="pink tag">>&lt;/&gt; WeB UI</li>
+    <li class="yellow tag">Html5</li>
+    <li class="mint tag">CSS3</li>
+    <li class="chrome silver tag">VSCode</li>
+    <li class="lime tag">Dasar SQL</li>
+
+  </ul>
+    </div>
+     </div>
+
+     </main>
+
+   
 
 </body>
 </html>
