@@ -1,55 +1,199 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+:root {
+  --bg: #f6fbff;
+  --blue: #7cc8fa;
+  --blue-soft: #d9f0ff;
+  --pink: #ffb5d8;
+  --pink-soft: #ffe3f1;
+  --lime: #c4f768;
+  --yellow: #fff185;
+  --ink: #1e2433;
 }
 
-body { 
-    min-height: 100vh;
-    min-height: 100svh;
-    background-color: hotpink;
-    background-image:url('../img/latarweb.webp');
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background-color: var(--bg);
+  /* Airbrush glow + kertas grid biru pastel */
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(255, 181, 216, 0.45), transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(124, 200, 250, 0.45), transparent 45%),
+    linear-gradient(to right, rgba(124, 200, 250, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(124, 200, 250, 0.22) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 28px 28px, 28px 28px;
 }
 
 .hero {
-  padding: 60px 20px;
+  padding: 56px 20px;
+}
+
+.hero-window {
+  max-width: 960px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.92);
+  border: 2px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: 6px 6px 0 var(--blue), 8px 8px 0 var(--ink);
+  overflow: hidden;
+}
+
+.window-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  border-bottom: 2px solid var(--ink);
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(45deg, rgba(124, 200, 250, 0.35) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(124, 200, 250, 0.35) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(124, 200, 250, 0.35) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(124, 200, 250, 0.35) 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+}
+
+.dot-color { 
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 1.8px solid var(--ink);
+}
+.dot.pink { background: var(--pink);}
+.dot.lime { background: var(--lime);}
+.dot.yellow { background: var(--yellow);}
+
+.window-bar,
+.status-bar { 
+  font-family: monospace;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1.5px solid var(--ink);
+  background-color: #ffffff;
+  cursor: default;     
+  user-select: none; 
+}
+.status-bar { 
+  background: var(--blue-soft);
 }
 
 .hero-content {
   display: flex;
   align-items: center;
-  gap: 32px;
-  max-width: 960px;
-  margin: 0 auto;
+  gap: 40px;
+  padding: 40px;
+}
+
+.wrap-photo { 
+  position: relative;
+  flex-shrink: 0;
+}
+
+.frame-photo {
+  margin: 0;
+  width: 220px;
+  padding: 10px 10px 14px;
+  background: #ffffff;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  box-shadow: 6px 6px 0 var(--pink), 8px 8px 0 var(--ink);
+  transform: rotate(-2.5deg);
 }
 
 .profile-photo {
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;       /* Membuat foto bulat */
-  object-fit: cover;        /* Agar foto tidak gepeng/tertarik */
-  flex-shrink: 0;           /* Mencegah foto mengecil karena teks panjang */
-  border: 4px solid #ffffff;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1.5px solid var(--ink);
+  display: block;
+}
+
+.caption-photo {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.tag-sticker {
+  position: absolute;
+  top: -14px;
+  left: -14px;
+  z-index: 2;
+  background: var(--pink);
+  border: 1.8px solid var(--ink);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 2px 2px 0 var(--ink);
+  animation: floatSticker 4s ease-in-out infinite;
+  cursor: default;      
+  user-select: none; 
+}
+
+.sticker-clover {
+  position: absolute;
+  bottom: -18px;
+  right: -18px;
+  width: 56px;
+  pointer-events: none;
+  filter: drop-shadow(2px 2px 0 var(--ink));
+  animation: floatSticker 3.5s ease-in-out infinite reverse;
+}
+
+@keyframes floatSticker {
+  0%, 100% { transform: translateY(0) rotate(-4deg); }
+  50% { transform: translateY(-6px) rotate(3deg); }
 }
 
 .hero-text h1 {
-  margin-top: 0;
+  margin: 0 0 12px;
+  font-size: 2.2rem;
+  line-height: 1.15;
+  text-shadow: 2px 2px 0 var(--blue-soft), 3px 3px 0 var(--pink);
 }
 
-/* Responsif untuk layar HP */
-@media (max-width: 768px) {
-  .hero-content {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .profile-photo {
-    width: 150px;
-    height: 150px;
-  }
+.hero-text p {
+  margin: 0 0 18px;
+  line-height: 1.7;
+  color: #2d3648;
 }
+
+.hero-tags {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border: 1.8px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 var(--ink);
+  cursor: default;      
+  user-select: none; 
+}
+.pink.tag { background: var(--pink-soft);}
+.lime.tag { background: #c4f768;}
+.blue.tag { background: var(--blue-soft);}
+.yellow.tag { background: var(--yellow);}
+.mint.tag { background: #8BE3C8;}
+.chrome-silver.tag { background:#D5DCE6;}
