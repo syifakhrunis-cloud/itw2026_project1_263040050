@@ -56,6 +56,39 @@ section[id] {
   font-size: 14px;
 }
 
+.brand-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--blue);
+  border: 1.8px solid var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  display: inline-block;
+  text-decoration: none;
+   color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1.8px solid transparent;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
 body {
   margin: 0;
   overflow: hidden;
@@ -143,7 +176,7 @@ body {
 
 .wrap-photo { 
   position: relative;
-  flex-shrink: 0;
+  flex-shrink: 0;  /* Biar foto gak mengecil kegencet teks */
 }
 
 .frame-photo {
@@ -246,7 +279,6 @@ body {
 .chrome-silver.tag { background:#D5DCE6;}
 
 @media (max-width: 768px) {
-  /* 1. Ubah foto & teks jadi tumpuk atas-bawah (bukan ke samping) */
   .hero-content {
     flex-direction: column;
     text-align: center;
@@ -271,7 +303,6 @@ body {
     width: 190px;
   }
 
-  /* 2. Rapikan header catur agar muat di lebar HP */
   .window-title {
     flex-wrap: wrap;
     gap: 6px;
