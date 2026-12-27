@@ -404,7 +404,7 @@ body {
   max-width: 72ch;
 }
 
-.about-badge, .skills-badge {
+.about-badge, .skills-badge, .contact-badge {
   display: inline-block;
   margin: 0 0 18px;
   font-family: var(--font-mono);
@@ -431,6 +431,7 @@ body {
   margin-bottom: 0;
 }
 
+/* skills css */
 .skills {
   padding: 20px 20px 56px;
 }
@@ -504,6 +505,32 @@ body {
 
 .skills-card h3, .skills-card p {
   margin: 0;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 2px dashed var(--ink);
+}
+
+.card-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  background: #ffffff;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 2px 8px;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+/* contact css */
+.contact-badge {
+  background: var(--blue);
 }
 
 /* RESPONSIVE (HP & TABLET) */
@@ -588,7 +615,7 @@ body {
   }
 
   .window-title,
-  .about-bar {
+  .about-bar, .contact-bar {
     gap: 8px;
     padding: 8px 12px;
   }
@@ -631,6 +658,16 @@ body {
     .music-player {
     padding: 12px 14px;
     margin-bottom: 22px;
+  }
+
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px 18px;
+  }
+
+  .submit-btn {
+    width: 100%;
   }
   
 }
