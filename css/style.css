@@ -9,7 +9,10 @@
   --pink: #ffb5d8;
   --pink-soft: #ffe3f1;
   --lime: #c4f768;
+  --lime-soft: #e7fdbc;
   --yellow: #fff185;
+  --mint: #8BE3C8;
+  --chrome-silver: #D5DCE6;
   --ink: #1e2433;
   --font-main: "Trebuchet MS", "Segoe UI", sans-serif;
   --font-mono: monospace;
@@ -340,8 +343,8 @@ body {
 .lime.tag { background: var(--lime);}
 .blue.tag { background: var(--blue-soft);}
 .yellow.tag { background: var(--yellow);}
-.mint.tag { background: #8BE3C8;}
-.chrome-silver.tag { background:#D5DCE6;}
+.mint.tag { background: var(--mint);}
+.chrome-silver.tag { background: var(--chrome-silver);}
 
 /* About css */
 .about {
@@ -401,7 +404,7 @@ body {
   max-width: 72ch;
 }
 
-.about-badge {
+.about-badge, .skills-badge {
   display: inline-block;
   margin: 0 0 18px;
   font-family: var(--font-mono);
@@ -428,7 +431,88 @@ body {
   margin-bottom: 0;
 }
 
+.skills {
+  padding: 20px 20px 56px;
+}
+
+.skills-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.skills-badge {
+  background: var(--yellow);
+}
+
+.skills-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.skills-card { 
+  height: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px;
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 4px 4px 0 var(--ink);
+  transition: transform 0.2s ease;
+}
+
+.skills-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 6px 8px 0 var(--ink);
+}
+
+.card-pink { 
+  background: var(--pink-soft);
+}
+.card-blue {
+  background: var(--blue-soft);
+}
+.card-lime {
+  background: var(--lime-soft);
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  margin: auto 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills-list li {
+  background: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 5px 13px;
+  border: 1.8px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 var(--ink);
+  cursor: default;      
+  user-select: none; 
+}
+
+.skills-card h3, .skills-card p {
+  margin: 0;
+}
+
 /* RESPONSIVE (HP & TABLET) */
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 768px) {
   .site-header {
     padding: 0 14px;
@@ -551,3 +635,8 @@ body {
   
 }
 
+@media (max-width: 600px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
