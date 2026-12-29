@@ -23,7 +23,8 @@ Palet warna: Mengusung tema **Y2K Pastel Scrapbook / Retro OS** dengan warna lem
 - `img/profile_syifawebp` - Foto  milik sendiri.
 - `img/clover/png` - Dibuat sendiri di canva
 **Pemutar musik** - Embed resmi spotify untuk lagu *"Right Now"* oleh Newjeans
-<a target="_blank" href="https://icons8.com/icons">Icons8</a> icons by <a target="_blank" href="https://icons8.com">Icons8</a>
+**Media icon** - Icons8, canva, Wikimedia Commons.
+
 
 ## AI Log
 
@@ -37,4 +38,5 @@ Palet warna: Mengusung tema **Y2K Pastel Scrapbook / Retro OS** dengan warna lem
 | 2026-12-27 | AI Assistant | Review struktur Grid/Flexbox Skills serta format Markdown README | Saran perbaikan struktur tag, typo CSS, dan perapian format `README.md` |
 
 ## Bonus yang Diklaim 
-- Form terkirim (Formspree): `index.html`, baris 216
+- Form terkirim (Formspree): `index.html`, baris 339
+- prefers-reduced-motion : 'style.css', baris 1127
