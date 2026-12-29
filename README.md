@@ -38,5 +38,6 @@ Palet warna: Mengusung tema **Y2K Pastel Scrapbook / Retro OS** dengan warna lem
 | 2026-12-27 | AI Assistant | Review struktur Grid/Flexbox Skills serta format Markdown README | Saran perbaikan struktur tag, typo CSS, dan perapian format `README.md` |
 
 ## Bonus yang Diklaim 
-- Form terkirim (Formspree): `index.html`, baris 339
-- prefers-reduced-motion : 'style.css', baris 1127
+- Form terkirim (Formspree)+1: `index.html`, baris 339
+-prefers-reduced-motio +1 : 'style.css', baris 1127
+- [Lighthouse Score](img/lighthouse-score.png)
