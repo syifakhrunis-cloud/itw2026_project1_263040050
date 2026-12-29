@@ -18,12 +18,16 @@ Palet warna: Mengusung tema **Y2K Pastel Scrapbook / Retro OS** dengan warna lem
 - `--font-main` (`"Trebuchet MS", "Segoe UI", sans-serif`) — dipilih karena bersih, ramah, dan mudah dibaca untuk paragraf di layar desktop maupun HP.
   
 - `--font-mono` (`monospace`) — dipilih untuk label jendela retro (`portfolio.exe`, `about_me.txt`), caption foto, dan badge agar memperkuat nuansa komputer retro Y2K.
+- `--font-display` (`Pacifico`) — dipilih karena terlihat selaras dengan tema
 
 ## Kredit Aset
 - `img/profile_syifawebp` - Foto  milik sendiri.
 - `img/clover/png` - Dibuat sendiri di canva
 **Pemutar musik** - Embed resmi spotify untuk lagu *"Right Now"* oleh Newjeans
-**Media icon** - Icons8, canva, Wikimedia Commons.
+**Media icon** - Icons8, Wikimedia Commons.
+**font** - Pacifio (google fonts)
+**Ilustrasi & Elemen Dekorasi** - Desain amplop & stiker daun dibuat mandiri di Canva
+
 
 
 ## AI Log
@@ -39,5 +43,5 @@ Palet warna: Mengusung tema **Y2K Pastel Scrapbook / Retro OS** dengan warna lem
 
 ## Bonus yang Diklaim 
 - Form terkirim (Formspree)+1: `index.html`, baris 339
--prefers-reduced-motio +1 : 'style.css', baris 1127
+- prefers-reduced-motio +1 : 'style.css', baris 1127
 - [Lighthouse Score](img/lighthouse-score.png)
