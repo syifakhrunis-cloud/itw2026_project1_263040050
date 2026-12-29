@@ -31,7 +31,6 @@ section[id] {
 body {
   margin: 0;
   overflow-x: clip;
-  overflow-y: auto;
   color: var(--ink);
   font-family: var(--font-main);
   background-color: var(--bg);
@@ -65,7 +64,6 @@ body {
   border: 2px solid var(--ink);
   border-radius: 999px;
   box-shadow: 4px 4px 0 var(--pink), 6px 6px 0 var(--ink);
-  backdrop-filter: blur(8px);
 }
 
 .nav-brand {
@@ -1124,4 +1122,18 @@ body {
    }
 .site-footer {
    margin: 0 14px 24px; justify-content: center; text-align: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
