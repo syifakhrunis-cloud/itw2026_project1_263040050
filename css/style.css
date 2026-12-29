@@ -449,7 +449,7 @@ body {
   background: var(--pink);
   border: 2px solid var(--ink);
   border-radius: 22px;
-  box-shadow: 6px 6px 0 var(--blue), 8px 8px 0 var(--ink);
+  box-shadow: 6px 6px 0 var(--yellow), 8px 8px 0 var(--ink);
   overflow: hidden;
   max-width: 960px;
   margin: 0 auto;
@@ -548,9 +548,9 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 11px;
   z-index: 1;
-  font-size: clamp(3.4rem, 11vw, 6.8rem);
+  font-size: clamp(3.4rem, 11vw, 7.5rem);
   pointer-events: none;
   user-select: none;
 }
@@ -572,7 +572,7 @@ body {
   position: relative;
   z-index: 2;
   width: 100%;
-  max-width: 410px;
+  max-width: 360px;
   transform: rotate(-1.5deg);
   transition: transform 0.3s ease;
 }
@@ -1103,10 +1103,10 @@ body {
     padding: 16px 14px 44px;
    }
 .envelope-wrap {
-   max-width: 300px;
+   max-width: 280px;
    }
 .bg-big-text { 
-  font-size: 2.3rem;
+  font-size: 2.8rem;
  }
 .leaf-sticker {
    width: 75px;
